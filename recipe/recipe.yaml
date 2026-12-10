@@ -1,6 +1,6 @@
 context:
   name: sprocket
-  version: "0.34.1"
+  version: "0.35.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/stjude-rust-labs/sprocket/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: e5d13afcf1beb48cc8c5947ca35b02849c3cdd940490f3f936887fb54c026056
+  sha256: 8cee0b120f809adb760af7b9fe7a0c371f519327af53aa936b0717c548ca5c25
 
 build:
   script:
